@@ -74,7 +74,6 @@ class KVStore:
                 entry = Entry("list", [])
                 target.put(record[1], entry)
             entry.value.append(record[2])
-            pass
         elif op == "LPOP":
             entry = target.get(record[1])
             if entry is not None and entry.kind == "list" and entry.value:
